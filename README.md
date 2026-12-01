@@ -53,6 +53,20 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 
 ---
 
+Machine Learning
+
+Supervised and Unsupervised Learning
+
+Regression and Classification
+
+Clustering
+
+Training and Testing Data
+
+Overfitting and Underfitting
+
+Model Evaluation
+
 ## 🎨 Creative Skills
 
 - Poster Designing
