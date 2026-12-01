@@ -1,8 +1,8 @@
-\<h1 align="center">Hi, I'm Balaji B\</h1>
+# Hi, I'm Balaji B 👋
 
-\<h3 align="center">Data Analyst | Power BI Developer\</h3>
+### Data Analyst | Power BI Developer
 
-\<p align="center">   Turning data into meaningful insights and better decisions. \</p>
+Turning data into meaningful insights and better decisions.
 
 ---
 
@@ -16,40 +16,30 @@
 
 ### Technical Skills
 
-| Category        | Technologies                          |
-| --------------- | ------------------------------------- |
-| Programming     | Python                                |
-| Database        | SQL                                   |
-| Visualization   | Power BI, Tableau                     |
-| Spreadsheet     | Microsoft Excel                       |
-| Other Interests | Data Analytics, Business Intelligence |
-
-### GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=balaji-07-cs&show_icons=true&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api?username=balaji-07-cs\&show_icons=true\&hide_border=true\&theme=default)" height="150" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=balaji-07-cs&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=balaji-07-cs\&layout=compact\&hide_border=true\&theme=default)" height="150" /> \</p>
-
-### Connect With Me
-
-\<p>   \<a href="[https://www.linkedin.com/in/balaji-b-501a7a327/](https://www.linkedin.com/in/balaji-b-501a7a327/)">LinkedIn\</a> |   \<a href="[https://github.com/balaji-07-cs](https://github.com/balaji-07-cs)">GitHub\</a> \</p>
+- **Programming:** Python
+- **Database:** SQL
+- **Data Visualization:** Power BI, Tableau
+- **Spreadsheet:** Microsoft Excel
+- **Core Interests:** Data Analytics, Business Intelligence
 
 ---
 
-\<p align="center">
-&#x20; \<i>Turning data into insights, one step at a time.\</i>
-\</p>
+### GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=balaji-07-cs&show_icons=true&hide_border=true&theme=default" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=balaji-07-cs&layout=compact&hide_border=true&theme=default" height="150">
+</p>
 
-<!--
-**balaji-07-cs/balaji-07-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Connect With Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LinkedIn: https://www.linkedin.com/in/balaji-b-501a7a327/
+- GitHub: https://github.com/balaji-07-cs
+
+---
+
+<p align="center">
+  Turning data into insights, one step at a time.
+</p>
