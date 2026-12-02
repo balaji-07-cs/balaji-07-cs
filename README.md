@@ -73,27 +73,27 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 <strong>Excel</strong>
 </td>
 </tr>
-</table>
+</table### Business Intelligence
 
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
+\<table> \<tr> \<td align="center"> \<img src="[https://img.icons8.com/color/48/power-bi.png](https://img.icons8.com/color/48/power-bi.png)" width="40" height="40">\<br> \<strong>Power BI\</strong> \</td> \<td align="center"> \<img src="[https://img.icons8.com/color/48/tableau-software.png](https://img.icons8.com/color/48/tableau-software.png)" width="40" height="40">\<br> \<strong>Tableau\</strong> \</td> \<td align="center"> \<img src="[https://img.icons8.com/color/48/microsoft-excel-2019.png](https://img.icons8.com/color/48/microsoft-excel-2019.png)" width="40" height="40">\<br> \<strong>Excel\</strong> \</td> \</tr> \</table>
+
+\
+
 
 ### Office Tools
 
-<table>
-<tr>
-<td align="center">
-<img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="40" height="40"><br>
-<strong>Microsoft Word</strong>
-</td>
-<td align="center">
-<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="40" height="40"><br>
-<strong>Microsoft Excel</strong>
-</td>
-</tr>
-</table>
-
----
+\<table>
+\<tr>
+\<td align="center">
+\<img src="[https://img.icons8.com/color/48/microsoft-word-2019.png](https://img.icons8.com/color/48/microsoft-word-2019.png)" width="40" height="40">\<br>
+\<strong>Microsoft Word\</strong>
+\</td>
+\<td align="center">
+\<img src="[https://img.icons8.com/color/48/microsoft-excel-2019.png](https://img.icons8.com/color/48/microsoft-excel-2019.png)" width="40" height="40">\<br>
+\<strong>Microsoft Excel\</strong>
+\</td>
+\</tr>
+\</table>
 
 ## Areas of Knowledge
 
