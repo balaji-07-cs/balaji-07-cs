@@ -20,28 +20,22 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 
 ### Programming & Database
 
-![Python](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)
-![SQL](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="35" height="35" alt="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="35" height="35" alt="SQL" />
 
 ### Data Analysis & Visualization
 
-![Pandas](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)
-![NumPy](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)
-![Matplotlib](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)
-![Seaborn](https://seaborn.pydata.org/_static/logo-wide-lightbg.svg)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="35" height="35" alt="Pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="35" height="35" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="35" height="35" alt="Matplotlib" /> <img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="65" height="35" alt="Seaborn" />
 
 ### Business Intelligence
 
-![Power BI](https://cdn.simpleicons.org/powerbi/F2C811)
-![Tableau](https://cdn.simpleicons.org/tableau/E97627)
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="35" height="35" alt="Power BI" /> <img src="https://cdn.simpleicons.org/tableau/E97627" width="35" height="35" alt="Tableau" />
 
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
 
 ### Office Tools
 
-![Excel](https://cdn.simpleicons.org/microsoftexcel/217346)
-![Word](https://cdn.simpleicons.org/microsoftword/2B579A)
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="35" height="35" alt="Excel" /> <img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="35" height="35" alt="Word" />
 
 ---
 
