@@ -60,12 +60,12 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 
 <table>
 <tr>
-<td align="center">
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="40" height="40" alt="Power BI"><br>
+<td align="center" width="120">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="28"><br>
 <strong>Power BI</strong>
 </td>
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tableau/tableau-original.svg" width="40" height="40" alt="Tableau"><br>
+<td align="center" width="120">
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" height="28"><br>
 <strong>Tableau</strong>
 </td>
 </tr>
@@ -78,12 +78,12 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 
 <table>
 <tr>
-<td align="center">
-<img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="40" height="40" alt="Microsoft Word"><br>
+<td align="center" width="150">
+<img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" height="28"><br>
 <strong>Microsoft Word</strong>
 </td>
-<td align="center">
-<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="40" height="40" alt="Microsoft Excel"><br>
+<td align="center" width="150">
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="28"><br>
 <strong>Microsoft Excel</strong>
 </td>
 </tr>
