@@ -23,11 +23,11 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 <table>
 <tr>
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"><br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"><br>
 <strong>Python</strong>
 </td>
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"><br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="SQL"><br>
 <strong>SQL</strong>
 </td>
 </tr>
@@ -38,19 +38,19 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 <table>
 <tr>
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40"><br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"><br>
 <strong>Pandas</strong>
 </td>
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40"><br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"><br>
 <strong>NumPy</strong>
 </td>
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40"><br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"><br>
 <strong>Matplotlib</strong>
 </td>
 <td align="center">
-<img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="65" height="40"><br>
+<img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="65" height="40" alt="Seaborn"><br>
 <strong>Seaborn</strong>
 </td>
 </tr>
@@ -61,39 +61,35 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 <table>
 <tr>
 <td align="center">
-<img src="https://img.icons8.com/color/48/power-bi.png" width="40" height="40"><br>
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="40" height="40" alt="Power BI"><br>
 <strong>Power BI</strong>
 </td>
 <td align="center">
-<img src="https://cdn.simpleicons.org/tableau/E97627" width="40" height="40"><br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tableau/tableau-original.svg" width="40" height="40" alt="Tableau"><br>
 <strong>Tableau</strong>
 </td>
-<td align="center">
-<img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" width="40" height="40"><br>
-<strong>Excel</strong>
-</td>
 </tr>
-</table### Business Intelligence
+</table>
 
-\<table> \<tr> \<td align="center"> \<img src="[https://img.icons8.com/color/48/power-bi.png](https://img.icons8.com/color/48/power-bi.png)" width="40" height="40">\<br> \<strong>Power BI\</strong> \</td> \<td align="center"> \<img src="[https://img.icons8.com/color/48/tableau-software.png](https://img.icons8.com/color/48/tableau-software.png)" width="40" height="40">\<br> \<strong>Tableau\</strong> \</td> \<td align="center"> \<img src="[https://img.icons8.com/color/48/microsoft-excel-2019.png](https://img.icons8.com/color/48/microsoft-excel-2019.png)" width="40" height="40">\<br> \<strong>Excel\</strong> \</td> \</tr> \</table>
-
-\
-
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
 
 ### Office Tools
 
-\<table>
-\<tr>
-\<td align="center">
-\<img src="[https://img.icons8.com/color/48/microsoft-word-2019.png](https://img.icons8.com/color/48/microsoft-word-2019.png)" width="40" height="40">\<br>
-\<strong>Microsoft Word\</strong>
-\</td>
-\<td align="center">
-\<img src="[https://img.icons8.com/color/48/microsoft-excel-2019.png](https://img.icons8.com/color/48/microsoft-excel-2019.png)" width="40" height="40">\<br>
-\<strong>Microsoft Excel\</strong>
-\</td>
-\</tr>
-\</table>
+<table>
+<tr>
+<td align="center">
+<img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="40" height="40" alt="Microsoft Word"><br>
+<strong>Microsoft Word</strong>
+</td>
+<td align="center">
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="40" height="40" alt="Microsoft Excel"><br>
+<strong>Microsoft Excel</strong>
+</td>
+</tr>
+</table>
+
+---
 
 ## Areas of Knowledge
 
