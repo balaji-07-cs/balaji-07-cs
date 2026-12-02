@@ -20,22 +20,78 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 
 ### Programming & Database
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="35" height="35" alt="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="35" height="35" alt="SQL" />
+<table>
+<tr>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"><br>
+<strong>Python</strong>
+</td>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"><br>
+<strong>SQL</strong>
+</td>
+</tr>
+</table>
 
 ### Data Analysis & Visualization
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="35" height="35" alt="Pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="35" height="35" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="35" height="35" alt="Matplotlib" /> <img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="65" height="35" alt="Seaborn" />
+<table>
+<tr>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40"><br>
+<strong>Pandas</strong>
+</td>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40"><br>
+<strong>NumPy</strong>
+</td>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40"><br>
+<strong>Matplotlib</strong>
+</td>
+<td align="center">
+<img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="65" height="40"><br>
+<strong>Seaborn</strong>
+</td>
+</tr>
+</table>
 
 ### Business Intelligence
 
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="35" height="35" alt="Power BI" /> <img src="https://cdn.simpleicons.org/tableau/E97627" width="35" height="35" alt="Tableau" />
+<table>
+<tr>
+<td align="center">
+<img src="https://img.icons8.com/color/48/power-bi.png" width="40" height="40"><br>
+<strong>Power BI</strong>
+</td>
+<td align="center">
+<img src="https://cdn.simpleicons.org/tableau/E97627" width="40" height="40"><br>
+<strong>Tableau</strong>
+</td>
+<td align="center">
+<img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" width="40" height="40"><br>
+<strong>Excel</strong>
+</td>
+</tr>
+</table>
 
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
 
 ### Office Tools
 
-<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="35" height="35" alt="Excel" /> <img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="35" height="35" alt="Word" />
+<table>
+<tr>
+<td align="center">
+<img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="40" height="40"><br>
+<strong>Microsoft Word</strong>
+</td>
+<td align="center">
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="40" height="40"><br>
+<strong>Microsoft Excel</strong>
+</td>
+</tr>
+</table>
 
 ---
 
