@@ -1,6 +1,4 @@
-# Hi, I'm Balaji B 👋
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Data+Analyst;Python+%26+SQL+Enthusiast;Business+Intelligence+Explorer;Turning+Data+into+Insights)
+# Balaji B | Data Analyst
 
 **Turning Data into Insights.**
 
@@ -22,27 +20,74 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 
 ### Programming & Database
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<table>
+<tr>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"><br>
+<strong>Python</strong>
+</td>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="SQL"><br>
+<strong>SQL</strong>
+</td>
+</tr>
+</table>
 
 ### Data Analysis & Visualization
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+<table>
+<tr>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"><br>
+<strong>Pandas</strong>
+</td>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"><br>
+<strong>NumPy</strong>
+</td>
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"><br>
+<strong>Matplotlib</strong>
+</td>
+<td align="center">
+<img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="65" height="40" alt="Seaborn"><br>
+<strong>Seaborn</strong>
+</td>
+</tr>
+</table>
 
 ### Business Intelligence
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="28"><br>
+<strong>Power BI</strong>
+</td>
+<td align="center" width="120">
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" height="28"><br>
+<strong>Tableau</strong>
+</td>
+</tr>
+</table>
+
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
 
 ### Office Tools
 
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
+<table>
+<tr>
+<td align="center" width="150">
+<img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" height="28"><br>
+<strong>Microsoft Word</strong>
+</td>
+<td align="center" width="150">
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="28"><br>
+<strong>Microsoft Excel</strong>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -76,47 +121,6 @@ I'm passionate about Data Analytics and Business Intelligence, with an interest 
 
 ---
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=balaji-07-cs&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=balaji-07-cs&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=balaji-07-cs&theme=tokyonight&hide_border=true)
-
----
-
-## Contribution Activity
-
-![Contribution Snake](https://raw.githubusercontent.com/balaji-07-cs/balaji-07-cs/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## Explore My Projects
-
-<details>
-<summary><strong>Data Analytics Projects</strong></summary>
-
-Projects involving data cleaning, exploratory analysis, visualization and insights.
-
-</details>
-
-<details>
-<summary><strong>Business Intelligence Projects</strong></summary>
-
-Projects involving interactive dashboards, reporting and business insights.
-
-</details>
-
-<details>
-<summary><strong>Python Projects</strong></summary>
-
-Projects involving Python programming and data analysis.
-
-</details>
-
----
-
 ## Creative Skills
 
 - Poster Designing
@@ -130,10 +134,8 @@ Projects involving Python programming and data analysis.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/balaji-07-cs)
 
-![Profile Views](https://komarev.com/ghpvc/?username=balaji-07-cs&label=Profile%20Views&color=0e75b6&style=flat)
-
 ---
 
 **Thanks for visiting my profile!**
 
-*Turning data into insights, one step at a time.* 🚀
+*Turning data into insights, one step at a time.*
