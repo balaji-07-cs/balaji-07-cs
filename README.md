@@ -8,19 +8,19 @@
 
 <!-- ==================== INTRODUCTION ==================== -->
 
-<h1 align="center">Hey there, I'm [YOUR_NAME] 👋</h1>
+<h1 align="center">Hey there, I'm [Balaji] 👋</h1>
 
-<h3 align="center">[YOUR_ROLE] | [YOUR_SPECIALIZATION]</h3>
+<h3 align="center   [Data analyst] | </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights;Exploring+Data+Analytics;Building+Interactive+Dashboards;Always+Learning+and+Growing" alt="Typing SVG">
 </p>
 
 <p align="center">
-  <a href="https://github.com/[YOUR_USERNAME]">
+  <a href="https://github.com/[https://github.com/balaji-07-cs/balaji-07-cs]">
     <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="GitHub followers">
   </a>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
+  <a href="https://github.com/[balaji-07-cs]?tab=repositories">
     <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="GitHub stars">
   </a>
   <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile views">
@@ -36,9 +36,9 @@
 <tr>
 <td width="65%" valign="middle">
 
-### Hello! I'm [YOUR_NAME]
+### Hello! I'm [Balaji]
 
-I'm a passionate [YOUR_ROLE] interested in exploring technology, solving problems, and transforming ideas into meaningful solutions.
+I'm a passionate [Data analyst] interested in exploring technology, solving problems, and transforming ideas into meaningful solutions.
 
 - 🔭 Currently working on: **[YOUR_CURRENT_PROJECT]**
 - 🌱 Currently learning: **[YOUR_CURRENT_LEARNING]**
